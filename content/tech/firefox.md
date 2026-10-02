@@ -32,3 +32,13 @@ took up the full screen.
 Revert to the previous behavior by disabling `Secret Settings > "Enable Homepage as a New Tab"`.
 
 You may need to enable the secret settings. Go to `About > About Firefox Nightly` and tap on the logo until it unlocks.
+
+## Disable the new tab UI
+
+The old theme is available as an extension: https://addons.mozilla.org/en-US/firefox/addon/firefox-proton
+
+Also, set these config values to disable the rounded corners on tabs:
+
+```
+browser.nova.enabled=false
+```
