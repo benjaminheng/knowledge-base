@@ -56,9 +56,14 @@ www.carousell.sg###credential_picker_container
 ! remove spotlight search results
 www.carousell.sg##div:has(> [data-testid*="listing-card-"]:has(p:has-text(/Spotlight/)))
 www.carousell.sg##div:has(> div > div > div > div > span:has-text(/Promoted content/))
+
+! clean up search results
 ||sl3-cdn.karousell.com/components/bulky-delivery-banner-t2d.png$image
 www.carousell.sg##div:has(>div > p:has-text(/Expert search tips/))
 www.carousell.sg###credential_picker_container
+
+! remove banner on sold listings
+www.carousell.sg##div:has(> div > p:has-text(/^View full detail$/))
 ```
 
 ## Shopee
